@@ -1,0 +1,20 @@
+cd
+cd OpenROAD-flow-scripts/
+source env.sh
+cd flow
+mkdir designs/src/adder_subtractor
+mkdir designs/nangate45/adder_subtractor
+cp designs/nangate45/gcd/* designs/nangate45/adder_subtractor
+cp /mnt/c/Users/sanketh/Downloads/adder_subtractor.v designs/src/adder_subtractor/
+gedit designs/nangate45/adder_subtractor/config.mk
+gedit designs/nangate45/adder_subtractor/constraint.sdc
+make DESIGN_CONFIG=./designs/nangate45/adder_subtractor/config.mk clean_all
+make DESIGN_CONFIG=./designs/nangate45/adder_subtractor/config.mk
+make DESIGN_CONFIG=./designs/nangate45/adder_subtractor/config.mk gui_final
+
+#inside openroad script i had run
+
+report_checks -unconstrained
+report_design_area
+report_power
+report_check_types

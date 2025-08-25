@@ -1,0 +1,52 @@
+
+19. Printing statistics.
+
+=== adder_subtractor ===
+
+   Number of wires:                132
+   Number of wire bits:            153
+   Number of public wires:          14
+   Number of public wire bits:      35
+   Number of ports:                  6
+   Number of port bits:             27
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                136
+     AND2_X1                         3
+     AND3_X1                         1
+     AND4_X1                         1
+     AOI211_X2                       1
+     AOI21_X1                        9
+     AOI221_X1                       5
+     AOI221_X4                       1
+     AOI22_X1                        2
+     BUF_X1                         14
+     BUF_X2                          6
+     BUF_X4                          3
+     BUF_X8                          1
+     INV_X1                         11
+     INV_X4                          1
+     MUX2_X1                         2
+     NAND2_X1                        4
+     NAND3_X1                        3
+     NOR2_X1                        16
+     NOR2_X4                         1
+     NOR3_X1                         2
+     NOR3_X4                         1
+     NOR4_X4                         1
+     OAI211_X2                       1
+     OAI21_X1                       10
+     OAI221_X1                       1
+     OAI221_X2                       1
+     OAI22_X1                        6
+     OAI33_X1                        1
+     OR2_X1                          3
+     OR3_X1                          1
+     OR4_X2                          1
+     XNOR2_X1                       18
+     XOR2_X1                         4
+
+   Chip area for module '\adder_subtractor': 170.772000
+     of which used for sequential elements: 0.000000 (0.00%)
+
